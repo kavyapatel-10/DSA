@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/kavyapatel-10/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/kavyapatel-10/DSA/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kavyapatel-10/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/kavyapatel-10/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0410-split-array-largest-sum](https://github.com/kavyapatel-10/DSA/tree/master/0410-split-array-largest-sum) |
 ## Simulation
 |  |
@@ -201,11 +202,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/kavyapatel-10/DSA/tree/master/0100-same-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/kavyapatel-10/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/kavyapatel-10/DSA/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/kavyapatel-10/DSA/tree/master/0100-same-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/kavyapatel-10/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/kavyapatel-10/DSA/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
 |  |
@@ -215,9 +218,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/kavyapatel-10/DSA/tree/master/0100-same-tree) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/kavyapatel-10/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/kavyapatel-10/DSA/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/kavyapatel-10/DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/kavyapatel-10/DSA/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
